@@ -1,0 +1,4 @@
+.venv
+.env
+epics_output
+__pycache__
